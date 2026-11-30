@@ -685,5 +685,22 @@
    }
   },
   "sessions": 12
+ },
+ "2026-11-30": {
+  "models": {
+   "claude-opus-5-5": {
+    "input": 426,
+    "output": 137396,
+    "cache_write": 1151172,
+    "cache_read": 104145899
+   },
+   "claude-sonnet-5-5": {
+    "input": 4,
+    "output": 41,
+    "cache_write": 25001,
+    "cache_read": 6446
+   }
+  },
+  "sessions": 8
  }
 }
