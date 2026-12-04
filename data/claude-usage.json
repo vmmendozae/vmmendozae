@@ -729,10 +729,56 @@
  "2026-12-02": {
   "models": {
    "claude-opus-5-5": {
-    "input": 640,
-    "output": 209094,
-    "cache_write": 2707575,
-    "cache_read": 80119463
+    "input": 1448,
+    "output": 392872,
+    "cache_write": 3248003,
+    "cache_read": 169326415
+   },
+   "claude-sonnet-5-5": {
+    "input": 69,
+    "output": 15202,
+    "cache_write": 104451,
+    "cache_read": 4208821
+   },
+   "claude-haiku-5-5": {
+    "input": 4,
+    "output": 480,
+    "cache_write": 5018,
+    "cache_read": 4021
+   }
+  },
+  "sessions": 13
+ },
+ "2026-12-03": {
+  "models": {
+   "claude-opus-5-5": {
+    "input": 1221,
+    "output": 315079,
+    "cache_write": 1142719,
+    "cache_read": 144865644
+   },
+   "claude-sonnet-5-5": {
+    "input": 73,
+    "output": 10516,
+    "cache_write": 101175,
+    "cache_read": 4014059
+   }
+  },
+  "sessions": 12
+ },
+ "2026-12-04": {
+  "models": {
+   "claude-opus-5-5": {
+    "input": 216,
+    "output": 35377,
+    "cache_write": 1546702,
+    "cache_read": 16321077
+   },
+   "claude-sonnet-5-5": {
+    "input": 2,
+    "output": 16,
+    "cache_write": 5911,
+    "cache_read": 3223
    }
   },
   "sessions": 8
