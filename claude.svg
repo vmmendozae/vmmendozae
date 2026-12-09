@@ -3,27 +3,27 @@
 <line x1="400" y1="24" x2="400" y2="186" stroke="#D6A75C"/>
 <text x="28" y="40" font-size="18" font-weight="700" fill="#9A3412">Claude Code</text>
 <text x="28" y="74" font-size="14" fill="#92400E">Tokens totales</text>
-<text x="372" y="74" font-size="14" font-weight="700" fill="#78350F" text-anchor="end">8.4B</text>
+<text x="372" y="74" font-size="14" font-weight="700" fill="#78350F" text-anchor="end">8.7B</text>
 <text x="28" y="100" font-size="14" fill="#92400E">Tokens este mes</text>
-<text x="372" y="100" font-size="14" font-weight="700" fill="#78350F" text-anchor="end">770.4M</text>
+<text x="372" y="100" font-size="14" font-weight="700" fill="#78350F" text-anchor="end">1.1B</text>
 <text x="28" y="126" font-size="14" fill="#92400E">Tokens generados por Claude</text>
-<text x="372" y="126" font-size="14" font-weight="700" fill="#78350F" text-anchor="end">18.2M</text>
+<text x="372" y="126" font-size="14" font-weight="700" fill="#78350F" text-anchor="end">18.8M</text>
 <text x="28" y="152" font-size="14" fill="#92400E">Días con Claude Code</text>
-<text x="372" y="152" font-size="14" font-weight="700" fill="#78350F" text-anchor="end">59</text>
+<text x="372" y="152" font-size="14" font-weight="700" fill="#78350F" text-anchor="end">60</text>
 <text x="28" y="178" font-size="14" fill="#92400E">Sesiones</text>
-<text x="372" y="178" font-size="14" font-weight="700" fill="#78350F" text-anchor="end">288</text>
+<text x="372" y="178" font-size="14" font-weight="700" fill="#78350F" text-anchor="end">310</text>
 <text x="428" y="40" font-size="18" font-weight="700" fill="#9A3412">Modelos</text>
 <text x="428" y="81" font-size="14" fill="#78350F">Opus 5.5</text>
 <rect x="540" y="70" width="200.0" height="14" rx="3" fill="#C2410C" opacity="1.00"/>
-<text x="748.0" y="81" font-size="13" fill="#92400E">7.9B</text>
+<text x="748.0" y="81" font-size="13" fill="#92400E">8.2B</text>
 <text x="428" y="111" font-size="14" fill="#78350F">Sonnet 5</text>
-<rect x="540" y="100" width="9.1" height="14" rx="3" fill="#C2410C" opacity="0.82"/>
-<text x="557.1" y="111" font-size="13" fill="#92400E">359M</text>
+<rect x="540" y="100" width="8.8" height="14" rx="3" fill="#C2410C" opacity="0.82"/>
+<text x="556.8" y="111" font-size="13" fill="#92400E">359M</text>
 <text x="428" y="141" font-size="14" fill="#78350F">Sonnet 5.5</text>
-<rect x="540" y="130" width="2.4" height="14" rx="3" fill="#C2410C" opacity="0.64"/>
-<text x="550.4" y="141" font-size="13" fill="#92400E">93.3M</text>
+<rect x="540" y="130" width="2.3" height="14" rx="3" fill="#C2410C" opacity="0.64"/>
+<text x="550.3" y="141" font-size="13" fill="#92400E">93.4M</text>
 <text x="428" y="171" font-size="14" fill="#78350F">Fable 5.2</text>
-<rect x="540" y="160" width="1.3" height="14" rx="3" fill="#C2410C" opacity="0.46"/>
-<text x="549.3" y="171" font-size="13" fill="#92400E">50M</text>
-<text x="784" y="198" font-size="10" fill="#92400E" text-anchor="end">Desde 06/05/2026 · tokens de entrada, salida y caché · actualizado 2026-12-08</text>
+<rect x="540" y="160" width="1.2" height="14" rx="3" fill="#C2410C" opacity="0.46"/>
+<text x="549.2" y="171" font-size="13" fill="#92400E">50M</text>
+<text x="784" y="198" font-size="10" fill="#92400E" text-anchor="end">Desde 06/05/2026 · tokens de entrada, salida y caché · actualizado 2026-12-09</text>
 </svg>
