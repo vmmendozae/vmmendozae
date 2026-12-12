@@ -877,18 +877,29 @@
  "2026-12-11": {
   "models": {
    "claude-opus-5-5": {
-    "input": 2406,
-    "output": 923092,
-    "cache_write": 4631810,
-    "cache_read": 223814451
+    "input": 2912,
+    "output": 1079881,
+    "cache_write": 7593035,
+    "cache_read": 272695600
    },
    "claude-sonnet-5-5": {
-    "input": 4,
-    "output": 35,
-    "cache_write": 10257,
-    "cache_read": 6446
+    "input": 95,
+    "output": 30914,
+    "cache_write": 183729,
+    "cache_read": 6233217
    }
   },
-  "sessions": 12
+  "sessions": 20
+ },
+ "2026-12-12": {
+  "models": {
+   "claude-opus-5-5": {
+    "input": 289,
+    "output": 83732,
+    "cache_write": 715736,
+    "cache_read": 21860088
+   }
+  },
+  "sessions": 2
  }
 }
