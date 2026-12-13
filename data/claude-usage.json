@@ -894,12 +894,18 @@
  "2026-12-12": {
   "models": {
    "claude-opus-5-5": {
-    "input": 289,
-    "output": 83732,
-    "cache_write": 715736,
-    "cache_read": 21860088
+    "input": 527,
+    "output": 189404,
+    "cache_write": 1304153,
+    "cache_read": 49786123
+   },
+   "claude-haiku-5-5": {
+    "input": 4,
+    "output": 655,
+    "cache_write": 7136,
+    "cache_read": 4101
    }
   },
-  "sessions": 2
+  "sessions": 4
  }
 }
