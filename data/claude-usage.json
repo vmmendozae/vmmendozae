@@ -907,5 +907,27 @@
    }
   },
   "sessions": 4
+ },
+ "2026-12-13": {
+  "models": {
+   "claude-opus-5-5": {
+    "input": 412,
+    "output": 207562,
+    "cache_write": 740567,
+    "cache_read": 50178841
+   }
+  },
+  "sessions": 1
+ },
+ "2026-12-14": {
+  "models": {
+   "claude-opus-5-5": {
+    "input": 1639,
+    "output": 357990,
+    "cache_write": 1413486,
+    "cache_read": 185150646
+   }
+  },
+  "sessions": 10
  }
 }
