@@ -1002,12 +1002,18 @@
  "2026-12-18": {
   "models": {
    "claude-opus-5-5": {
-    "input": 1463,
-    "output": 386663,
-    "cache_write": 1702336,
-    "cache_read": 119424995
+    "input": 1624,
+    "output": 408098,
+    "cache_write": 1943269,
+    "cache_read": 124446946
+   },
+   "claude-sonnet-5-5": {
+    "input": 60,
+    "output": 16553,
+    "cache_write": 125917,
+    "cache_read": 3787099
    }
   },
-  "sessions": 12
+  "sessions": 15
  }
 }
