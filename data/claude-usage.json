@@ -1094,12 +1094,29 @@
  "2026-12-24": {
   "models": {
    "claude-opus-5-6": {
-    "input": 132,
-    "output": 23277,
-    "cache_write": 384756,
-    "cache_read": 6302836
+    "input": 150,
+    "output": 28245,
+    "cache_write": 511279,
+    "cache_read": 7046421
+   },
+   "claude-sonnet-5-5": {
+    "input": 22,
+    "output": 2793,
+    "cache_write": 75139,
+    "cache_read": 1060941
    }
   },
-  "sessions": 5
+  "sessions": 8
+ },
+ "2026-12-25": {
+  "models": {
+   "claude-opus-5-6": {
+    "input": 149,
+    "output": 29624,
+    "cache_write": 516057,
+    "cache_read": 7802970
+   }
+  },
+  "sessions": 6
  }
 }
