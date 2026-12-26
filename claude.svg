@@ -11,7 +11,7 @@
 <text x="28" y="152" font-size="14" fill="#92400E">Días con Claude Code</text>
 <text x="372" y="152" font-size="14" font-weight="700" fill="#78350F" text-anchor="end">74</text>
 <text x="28" y="178" font-size="14" fill="#92400E">Sesiones</text>
-<text x="372" y="178" font-size="14" font-weight="700" fill="#78350F" text-anchor="end">481</text>
+<text x="372" y="178" font-size="14" font-weight="700" fill="#78350F" text-anchor="end">484</text>
 <text x="428" y="40" font-size="18" font-weight="700" fill="#9A3412">Modelos</text>
 <text x="428" y="81" font-size="14" fill="#78350F">Opus 5.5</text>
 <rect x="540" y="70" width="200.0" height="14" rx="3" fill="#C2410C" opacity="1.00"/>
@@ -21,9 +21,9 @@
 <text x="554.6" y="111" font-size="13" fill="#92400E">359M</text>
 <text x="428" y="141" font-size="14" fill="#78350F">Opus 5.6</text>
 <rect x="540" y="130" width="3.0" height="14" rx="3" fill="#C2410C" opacity="0.64"/>
-<text x="551.0" y="141" font-size="13" fill="#92400E">162.3M</text>
+<text x="551.0" y="141" font-size="13" fill="#92400E">165M</text>
 <text x="428" y="171" font-size="14" fill="#78350F">Sonnet 5.5</text>
 <rect x="540" y="160" width="2.9" height="14" rx="3" fill="#C2410C" opacity="0.46"/>
-<text x="550.9" y="171" font-size="13" fill="#92400E">156.2M</text>
-<text x="784" y="198" font-size="10" fill="#92400E" text-anchor="end">Desde 06/05/2026 · tokens de entrada, salida y caché · actualizado 2026-12-25</text>
+<text x="550.9" y="171" font-size="13" fill="#92400E">156.9M</text>
+<text x="784" y="198" font-size="10" fill="#92400E" text-anchor="end">Desde 06/05/2026 · tokens de entrada, salida y caché · actualizado 2026-12-26</text>
 </svg>
