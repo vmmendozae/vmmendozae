@@ -1124,5 +1124,16 @@
    }
   },
   "sessions": 9
+ },
+ "2026-12-27": {
+  "models": {
+   "claude-opus-5-6": {
+    "input": 86,
+    "output": 103333,
+    "cache_write": 223940,
+    "cache_read": 6560123
+   }
+  },
+  "sessions": 1
  }
 }
